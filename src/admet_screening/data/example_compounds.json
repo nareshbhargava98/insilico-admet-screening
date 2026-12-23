@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "note": "Illustrative descriptor sets. Names are invented placeholders; the values are hand-written examples, not measurements of any real compound.",
+  "compounds": [
+    {
+      "name": "DEMO-001-small-polar",
+      "molecular_weight": 284.3,
+      "clogp": 1.2,
+      "tpsa": 78.0,
+      "hbd": 2,
+      "hba": 5,
+      "rotatable_bonds": 4,
+      "aromatic_rings": 2,
+      "basic_pka": 0.0,
+      "structural_flags": []
+    },
+    {
+      "name": "DEMO-002-lipophilic-base",
+      "molecular_weight": 448.6,
+      "clogp": 5.1,
+      "tpsa": 42.0,
+      "hbd": 1,
+      "hba": 4,
+      "rotatable_bonds": 7,
+      "aromatic_rings": 3,
+      "basic_pka": 9.4,
+      "structural_flags": []
+    },
+    {
+      "name": "DEMO-003-large-flexible",
+      "molecular_weight": 652.8,
+      "clogp": 2.4,
+      "tpsa": 168.0,
+      "hbd": 6,
+      "hba": 11,
+      "rotatable_bonds": 14,
+      "aromatic_rings": 2,
+      "basic_pka": 6.1,
+      "structural_flags": ["metabolic_soft_spot"]
+    },
+    {
+      "name": "DEMO-004-flat-aromatic",
+      "molecular_weight": 396.4,
+      "clogp": 4.8,
+      "tpsa": 55.0,
+      "hbd": 1,
+      "hba": 4,
+      "rotatable_bonds": 3,
+      "aromatic_rings": 5,
+      "basic_pka": 0.0,
+      "structural_flags": ["nitroaromatic"]
+    },
+    {
+      "name": "DEMO-005-balanced-lead",
+      "molecular_weight": 362.4,
+      "clogp": 2.8,
+      "tpsa": 86.0,
+      "hbd": 2,
+      "hba": 6,
+      "rotatable_bonds": 5,
+      "aromatic_rings": 2,
+      "basic_pka": 7.2,
+      "structural_flags": []
+    }
+  ]
+}
