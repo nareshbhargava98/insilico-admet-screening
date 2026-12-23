@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "name": "generic-descriptor-alerts",
+  "description": "Original, generic structural and physicochemical liability alerts written for this project. Thresholds are illustrative teaching values, not a proprietary or curated commercial alert set.",
+  "default_severity": "medium",
+  "alerts": [
+    {
+      "id": "lipophilic_base_cation_risk",
+      "title": "Lipophilic basic amine",
+      "description": "A strongly basic centre combined with high lipophilicity gives a cationic, membrane-partitioning species. This combination is a widely discussed general risk factor for off-target ion-channel and phospholipid interactions.",
+      "severity": "high",
+      "endpoints": ["herg"],
+      "descriptor_conditions": [
+        { "feature": "clogp", "operator": "ge", "value": 3.5 },
+        { "feature": "basic_pka", "operator": "ge", "value": 8.0 }
+      ]
+    },
+    {
+      "id": "high_lipophilicity_low_polarity",
+      "title": "High lipophilicity with low polar surface area",
+      "description": "Greasy, weakly polar molecules tend to show promiscuous binding and increased metabolic turnover, which is commonly associated with non-specific toxicity burden.",
+      "severity": "high",
+      "endpoints": ["hepatotoxicity", "herg"],
+      "descriptor_conditions": [
+        { "feature": "clogp", "operator": "ge", "value": 4.5 },
+        { "feature": "tpsa", "operator": "le", "value": 60.0 }
+      ]
+    },
+    {
+      "id": "excessive_aromaticity",
+      "title": "High aromatic ring count",
+      "description": "A large number of aromatic rings raises planarity and flat-surface stacking, reduces aqueous solubility and is frequently linked to poorer developability.",
+      "severity": "medium",
+      "endpoints": ["hepatotoxicity", "bioavailability"],
+      "descriptor_conditions": [
+        { "feature": "aromatic_rings", "operator": "ge", "value": 4.0 }
+      ]
+    },
+    {
+      "id": "beyond_rule_of_five_bulk",
+      "title": "Large, flexible, highly polar molecule",
+      "description": "Simultaneously high mass, flexibility and polarity places a molecule well outside the classical oral chemical space and usually predicts poor passive permeability.",
+      "severity": "medium",
+      "endpoints": ["bioavailability"],
+      "descriptor_conditions": [
+        { "feature": "molecular_weight", "operator": "ge", "value": 550.0 },
+        { "feature": "rotatable_bonds", "operator": "ge", "value": 11.0 },
+        { "feature": "tpsa", "operator": "ge", "value": 140.0 }
+      ]
+    },
+    {
+      "id": "donor_overload",
+      "title": "Excess hydrogen-bond donors",
+      "description": "Many donors impose a high desolvation penalty at the membrane interface and typically limit absorption.",
+      "severity": "low",
+      "endpoints": ["bioavailability"],
+      "descriptor_conditions": [
+        { "feature": "hbd", "operator": "ge", "value": 6.0 }
+      ]
+    },
+    {
+      "id": "user_flag_reactive_electrophile",
+      "title": "User-declared reactive electrophile",
+      "description": "The submitter marked this compound as containing an electrophilic centre capable of covalent modification of proteins. Covalent reactivity should be justified by design intent rather than appearing incidentally.",
+      "severity": "high",
+      "endpoints": ["hepatotoxicity"],
+      "any_flags": ["reactive_electrophile", "michael_acceptor", "acyl_halide"]
+    },
+    {
+      "id": "user_flag_nitroaromatic",
+      "title": "User-declared nitroaromatic group",
+      "description": "The submitter marked a nitro group on an aromatic ring. Such groups can undergo reduction to reactive intermediates and are commonly deprioritised in early safety triage.",
+      "severity": "high",
+      "endpoints": ["hepatotoxicity"],
+      "any_flags": ["nitroaromatic"]
+    },
+    {
+      "id": "user_flag_metabolic_soft_spot",
+      "title": "User-declared metabolic soft spot",
+      "description": "The submitter marked a site expected to be rapidly oxidised or hydrolysed. A dominant soft spot usually drives first-pass loss and variable exposure.",
+      "severity": "medium",
+      "endpoints": ["bioavailability"],
+      "any_flags": ["metabolic_soft_spot", "ester_prodrug_linker"]
+    }
+  ]
+}
