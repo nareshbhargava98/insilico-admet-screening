@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "insilico-admet-screening"
+version = "0.1.0"
+description = "Descriptor-based in-silico ADMET and safety liability screening with transparent QSAR models, rule filters and per-feature explanations."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Naresh Vallakati", email = "nareshbhargava98@gmail.com" }]
+keywords = ["admet", "qsar", "hERG", "hepatotoxicity", "bioavailability", "cheminformatics"]
+classifiers = [
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+dependencies = ["numpy>=1.26"]
+
+[project.optional-dependencies]
+yaml = ["pyyaml>=6.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+admet-screen = "admet_screening.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/nareshbhargava98/insilico-admet-screening"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+admet_screening = ["config/*.json", "data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
