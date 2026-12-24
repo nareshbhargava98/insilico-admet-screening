@@ -1,0 +1,17 @@
+Check this aggregate example. Return only JSON. Report count (value), denominator (total) and percent (100 * value / total, rounded to two decimals). Copy project and sources exactly. Set status to "Human review required". No other keys or claims.
+{
+  "project": "insilico-admet-screening",
+  "domain": "Drug discovery",
+  "title": "What do the metric tests cover?",
+  "baseline": "Metric test functions",
+  "observed": "ROC test functions",
+  "total": 10,
+  "value": 6,
+  "method": "Count test functions with the test_roc_ prefix in the metrics module.",
+  "interpretation": "The ROC tests cover ties, constant scores and inverted rankings. Separate checks address calibration error and invalid inputs.",
+  "limitation": "This describes the test inventory, not model accuracy or code coverage.",
+  "sources": [
+    "tests/test_metrics.py"
+  ],
+  "dataset": "Synthetic project data or software checks"
+}

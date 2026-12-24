@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "insilico-admet-screening",
+  "agent": "Model documentation review agent",
+  "question": "Check whether a synthetic model report identifies its version and source.",
+  "dataset": "Bundled synthetic example",
+  "records_reviewed": 2,
+  "records_with_missing_metadata": 1,
+  "findings": [
+    {
+      "record_id": "SYN-02",
+      "missing_fields": [
+        "model_version"
+      ]
+    }
+  ],
+  "status": "Human review required",
+  "disclaimer": "Metadata completeness only; not scientific, clinical, or regulatory evidence."
+}

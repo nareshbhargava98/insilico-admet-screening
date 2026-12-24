@@ -1,0 +1,10 @@
+{
+  "project": "insilico-admet-screening",
+  "sources": [
+    "tests/test_metrics.py"
+  ],
+  "status": "Human review required",
+  "count": 6,
+  "denominator": 10,
+  "percent": 60.0
+}

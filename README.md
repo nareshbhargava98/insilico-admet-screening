@@ -1,4 +1,22 @@
-# insilico-admet-screening
+# Drug discovery | What do the metric tests cover?
+
+Count test functions with the test_roc_ prefix in the metrics module.
+
+[![Metric test functions: 10 · ROC test functions: 6](media/review.gif)](media/showcase.mp4)
+
+**6 ÷ 10 × 100 = 60%** · Metric test functions: 10 · ROC test functions: 6
+
+The ROC tests cover ties, constant scores and inverted rankings. Separate checks address calibration error and invalid inputs. This describes the test inventory, not model accuracy or code coverage.
+
+[See the calculation](SHOWCASE.md) · [Source figures](examples/report-input.json) · [Result](examples/report-result.json) · [HD video](media/showcase.mp4) · [Still image](media/showcase-poster.png)
+
+Run `python -m agents.report` locally or [check an answer from Claude or ChatGPT](SHOWCASE.md#check-a-claude-or-chatgpt-answer).
+[Agents](AGENTS.md) · [Skill library](SKILLS.md) · [Report skill](skills/check-report/SKILL.md)
+
+Synthetic project example or software check. The 3D artwork is illustrative. Research and education only.
+
+## Original toolkit: insilico-admet-screening
+<!-- review-end -->
 
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
@@ -295,3 +313,9 @@ safety or regulatory decision, or to inform the care of any person or animal.
   in-silico ADMET and safety assessment.
 - GitHub: [nareshbhargava98](https://github.com/nareshbhargava98) ·
   Email: nareshbhargava98@gmail.com
+
+
+<!-- agent-showcase -->
+## Synthetic agent showcase
+
+See [SHOWCASE.md](SHOWCASE.md) for the source-linked report, animated walkthrough, and [SKILLS.md](SKILLS.md) index. The example is synthetic and not validated for clinical or regulatory use.

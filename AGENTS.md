@@ -98,3 +98,15 @@ Every substantive response contains, in order:
 
 Machine-readable output must use the CLI `--format json` schema so downstream
 tools do not have to parse prose.
+
+<!-- review-case -->
+## Synthetic review pair
+
+The [record reviewer](agents/showcase_agent.py) identifies missing fields. The [handoff checker](agents/handoff.py) rejects changed IDs, findings or review status. Follow the [case skill](skills/review-model-version/SKILL.md) from the project root. Neither agent needs credentials or a network connection.
+
+<!-- report-review -->
+## Report review
+
+[What do the metric tests cover?](SHOWCASE.md) · [Skill](skills/check-report/SKILL.md) · [Offline reviewer](agents/report.py)
+
+This describes the test inventory, not model accuracy or code coverage.
